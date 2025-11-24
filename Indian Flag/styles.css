@@ -1,0 +1,322 @@
+.container {
+    height: 450px;
+    width: 800px;
+    position: relative;
+}
+
+body {
+    display: flex;
+    background-color: wheat;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.orange {
+    height: 150px;
+    width: 800px;
+    background-color: orange;
+}
+
+.white {
+    display: flex;
+    height: 150px;
+    width: 800px;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+.green {
+    height: 150px;
+    width: 800px;
+    background-color: green;
+}
+
+.circle {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: white;
+    border: 5px solid #000080;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.min-circle {
+    position: absolute;
+    height: 14px;
+    width: 14px;
+    border-radius: 50%;
+    position: absolute;
+    background-color: #000080;
+    top: 43px;
+    left: 43px;
+}
+
+.spokes1 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(0deg);
+}
+
+.spokes2 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(15deg);
+}
+
+.spokes3 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(30deg);
+}
+
+.spokes4 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(45deg);
+}
+
+.spokes5 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(60deg);
+}
+
+.spokes6 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(75deg);
+}
+
+.spokes7 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(90deg);
+}
+
+.spokes8 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(105deg);
+}
+
+.spokes9 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(120deg);
+}
+
+.spokes10 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(135deg);
+}
+
+.spokes11 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(150deg);
+}
+
+.spokes12 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(165deg);
+}
+
+.spokes13{
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(180deg);
+}
+
+.spokes14 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(195deg);
+}
+
+.spokes15{
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(210deg);
+}
+
+.spokes16 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(225deg);
+}
+
+.spokes17 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(240deg);
+}
+
+.spokes18 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(255deg);
+}
+
+.spokes19{
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(270deg);
+}
+
+.spokes20 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(285deg);
+}
+
+.spokes21 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(300deg);
+}
+
+.spokes22 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(315deg);
+}
+
+.spokes23 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(330deg);
+}
+
+.spokes24 {
+  width: 2px;
+  height: 40px;
+  background: #000080;
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  transform-origin: 1px 0px;
+  transform: rotate(345deg);
+}
